@@ -2,7 +2,7 @@ Example graph and data
 
 invoking `python wetgraph.py -f 16-08-13 -l 16-08-13` with the data below generates 
 
-image placeholder
+![Aug 13, 2016 water usage](https://github.com/BobBaylor/wet/blob/master/16-08-13.png)
 
 sample waterlog.txt: 
 
